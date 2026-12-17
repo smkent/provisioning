@@ -8,6 +8,7 @@
         - dkms
         - easytag
         - exiv2
+        - ffmpeg
         - fonts-lato
         - fonts-powerline
         - fonts-roboto
