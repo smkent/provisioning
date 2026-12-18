@@ -4,7 +4,7 @@ Ansible provisioning scripts for my machines
 
 [![License](https://img.shields.io/github/license/smkent/provisioning)](https://github.com/smkent/provisioning/blob/main/COPYING)
 [![CI](https://github.com/smkent/provisioning/actions/workflows/ci.yaml/badge.svg)](https://github.com/smkent/provisioning/actions/workflows/ci.yaml)
-[![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovatebot)](https://renovatebot.com)
+[![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovate&logoColor=white)](https://renovatebot.com)
 [![GitHub stars](https://img.shields.io/github/stars/smkent/provisioning?style=social)](https://github.com/smkent/provisioning)
 
 These scripts are meant for desktop/laptop systems running Ubuntu Linux.
